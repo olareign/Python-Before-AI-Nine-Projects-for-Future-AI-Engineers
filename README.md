@@ -6,7 +6,7 @@ Official companion repository for the book *Python Before AI*, published by Olar
 
 > **Note:** this repository contains the project code that accompanies the book. The book itself (PDF) is delivered to your email after purchase — this repo is your code companion, not the product.
 
-📘 **Get the book:** [Selar link here]
+📘 **Get the book:** [Selar link here](https://selar.com/4f67n6cq4u)
 
 ---
 
