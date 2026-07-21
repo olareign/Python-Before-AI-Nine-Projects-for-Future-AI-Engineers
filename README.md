@@ -1,68 +1,77 @@
-# Python-Before-AI-Nine-Projects-for-Future-AI-Engineers
-This repository contains the complete source code, projects, and examples that accompany the **Python Before AI** book.
+# Python Before AI
 
-The goal of this repository is to provide readers with practical, hands-on experience while working through each chapter of the book.
+**Nine Projects to Build the Foundation Every AI Engineer Needs**
 
-## Repository Structure
+Official companion repository for the book *Python Before AI*, published by Olareign.
 
-Each chapter has its own directory containing the relevant source code and projects.
+> **Note:** this repository contains the project code that accompanies the book. The book itself (PDF) is delivered to your email after purchase — this repo is your code companion, not the product.
+
+📘 **Get the book:** [Selar link here]
+
+---
+
+## What this book teaches
+
+Everyone wants to build with AI. Almost nobody wants to admit their Python is shaky. This book fixes the foundation first: nine real projects that take you from a first script to the file handling, data structures, OOP, APIs, and concurrency that AI engineering actually stands on — before a single model is involved.
+
+Every chapter builds one complete project and carries two altitudes: the main flow that makes it work, and a **Level Up** section that pushes the same project into professional territory.
+
+## Repository structure
 
 ```
-Python-Before-AI/
-│
-├── Chapter-01/
-├── Chapter-02/
-├── Chapter-03/
-├── Chapter-04/
-├── ...
+python-before-ai/
+├── ch01-cli-calculator/
+├── ch02-expense-tracker/
+├── ch03-notes-file-manager/
+├── ch04-grade-management/
+├── ch05-library-system/
+├── ch06-rest-api-client/
+├── ch07-file-downloader/
+├── ch08-productivity-tool/
+├── ch09-capstone-data-automation/
 └── README.md
 ```
 
+Each chapter folder contains:
+
+- `starter/` — the scaffold to begin the chapter from
+- `final/` — a complete reference implementation
+- `exercises/` — solutions to the chapter's mini exercises
+
+## The nine projects
+
+| # | Project | What it builds in you |
+|---|---------|----------------------|
+| 1 | CLI Calculator | Syntax, functions, control flow, input handling |
+| 2 | Personal Expense Tracker | Data structures, persistence basics |
+| 3 | Notes & File Manager | File I/O, paths, error handling |
+| 4 | Student Grade Management System | OOP: classes, methods, design |
+| 5 | Library Management System | OOP at scale, relationships between objects |
+| 6 | REST API Client | HTTP, JSON, working with real APIs |
+| 7 | Multi-threaded File Downloader | Concurrency, threads, real-world speed |
+| 8 | Command-Line Productivity Tool | Argument parsing, packaging, polish |
+| 9 | Capstone: Data Processing & Automation Tool | Everything, assembled |
+
 ## Requirements
 
-- Python 3.13 or later
-- Git
-- A code editor (VS Code recommended)
+- Python 3.13+ (3.11+ works for nearly everything)
+- No external services required; chapter 6 uses free public APIs
 
-## Getting Started
+## How to use this repo
 
-Clone the repository:
-
-```bash
-git clone https://github.com/<your-username>/python-before-ai.git
-```
-
-Navigate to any chapter:
-
-```bash
-cd Chapter-01
-```
-
-Run the example:
-
-```bash
-python main.py
-```
-
-## What You'll Learn
-
-- Python fundamentals
-- Variables and data types
-- Operators
-- Control flow
-- Functions
-- Modules and packages
-- Object-Oriented Programming
-- File handling
-- Error handling
-- Virtual environments
-- Best practices
-- Building real-world projects
-
-## Contributions
-
-This repository is maintained alongside the book. While issue reports are welcome, the primary purpose is to provide the official code examples.
+1. Read the chapter in the book first — the code makes sense in the order the book builds it.
+2. Start from `starter/`, type the code yourself (this matters), and compare against `final/` when stuck.
+3. Do the exercises before opening `exercises/`.
 
 ## License
 
-See the LICENSE file for details.
+- **Code:** free for personal and commercial use, no attribution required.
+- **Book text and PDF:** © 2026 Abdulrasaq Taofeeq. All rights reserved. Please don't redistribute the book.
+
+## Author
+
+**Abdulrasaq Taofeeq** (Olareign) — software engineer building and shipping production systems in Node.js/TypeScript, PostgreSQL, and React/Next.js.
+
+- 📧 abdulrasaqolarewaju88@gmail.com
+- 🐙 [github.com/olareign](https://github.com/olareign)
+- 📚 More books in **The Olareign Engineering Series:** *React to Engineer* · *The Server Side of Next.js* · *C# for TypeScript Engineers*
